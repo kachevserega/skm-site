@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СКМ — Система Контроля Майнинга</title>
+  <meta name="description" content="Продажа, настройка и ремонт ASIC-майнеров. Майнинг-отель, обмен криптовалюты. Знаем. Делаем. Отвечаем." />
+  <meta property="og:title" content="СКМ — Система Контроля Майнинга" />
+  <meta property="og:description" content="Продажа и ремонт ASIC-майнеров. Опыт. Гарантия. Результат." />
+  <meta property="og:image" content="hero.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <img src="logo.png" alt="СКМ лого" class="nav__logo-img" />
+        <span class="nav__logo-text">СКМ</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="https://t.me/stroev85" target="_blank" class="btn btn--sm">Написать в Telegram</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="hero.png" alt="Майнинг-оборудование" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content container">
+      <h1 class="hero__title">Майнинг под контролем</h1>
+      <p class="hero__sub">Продажа оборудования, настройка, обслуживание и ремонт ASIC-майнеров,<br>майнинг-отель и обмен криптовалюты.</p>
+      <div class="hero__cta">
+        <a href="https://t.me/stroev85" target="_blank" class="btn btn--primary">Написать в Telegram</a>
+        <a href="tel:+79823430128" class="btn btn--ghost">Позвонить: +7 982 343-01-28</a>
+      </div>
+      <p class="hero__slogan">Знаем. Делаем. Отвечаем.</p>
+    </div>
+    <div class="hero__scroll">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stats__item">
+        <span class="stats__num">3 года</span>
+        <span class="stats__label">Опыт в майнинге</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num">3 000+</span>
+        <span class="stats__label">Проданных аппаратов</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num">1 000+</span>
+        <span class="stats__label">Отремонтированных аппаратов</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num">48 ч</span>
+        <span class="stats__label">Среднее время ремонта</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num">100%</span>
+        <span class="stats__label">Гарантия на работы</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-label">Что мы делаем</div>
+      <h2 class="section-title">Услуги</h2>
+      <div class="services__grid">
+
+        <!-- 1. Продажа -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M24 16v4M24 28v4M17 21l3.5 2M27.5 25l3.5 2M17 27l3.5-2M27.5 23l3.5-2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Продажа оборудования</h3>
+          <p class="service-card__desc">Новые и проверенные б/у ASIC-майнеры с гарантией. Поможем подобрать под бюджет и цели.</p>
+          <div class="service-card__price">Antminer S19 Pro, S21, S21 Pro · Whatsminer M50, M60 · Avalon A13</div>
+        </div>
+
+        <!-- 2. Настройка -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 24h8l4-12 6 24 4-12h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Настройка и мониторинг</h3>
+          <p class="service-card__desc">Подключение к пулу, оптимизация прошивки, настройка оверклокинга. Удалённый и выездной формат.</p>
+          <div class="service-card__price">от 1 000 ₽</div>
+        </div>
+
+        <!-- 3. Ремонт -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="4" fill="currentColor" opacity="0.2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Обслуживание и ремонт</h3>
+          <p class="service-card__desc">Диагностика и ремонт Antminer, Whatsminer, Avalon. Замена hashboard, чип-ремонт, восстановление блоков питания.</p>
+          <div class="service-card__price">от 500 ₽ · Диагностика бесплатно</div>
+        </div>
+
+        <!-- 4. Майнинг-отель -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 36V20l12-8 12 8v16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 36v-8h8v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="34" cy="14" r="5" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M34 11v3l2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Майнинг-отель</h3>
+          <p class="service-card__desc">Размещение ваших майнеров на нашей площадке. Стабильное электричество, охлаждение, мониторинг 24/7.</p>
+          <div class="service-card__price">от 5 р/кВт·ч</div>
+        </div>
+
+        <!-- 5. Обмен -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="14" width="32" height="22" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M16 28l4-4 4 4 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Обмен криптовалюты</h3>
+          <p class="service-card__desc">Выгодный курс, быстрый обмен BTC, ETH, USDT на наличные и наоборот.</p>
+          <div class="service-card__price">Выгодный курс</div>
+        </div>
+
+        <!-- 6. Консультация -->
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="18" r="7" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M10 38c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Консультация</h3>
+          <p class="service-card__desc">Помогаем новичкам разобраться с майнингом: что купить, где разместить, сколько зарабатывать.</p>
+          <div class="service-card__price">Бесплатно</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <div class="container">
+      <div class="section-label">Просто и быстро</div>
+      <h2 class="section-title">Как мы работаем</h2>
+      <div class="how__steps">
+        <div class="how__step">
+          <div class="how__num">01</div>
+          <h3>Обращаетесь</h3>
+          <p>Пишете в Telegram или звоните. Описываете задачу — ремонт, покупка, размещение или обмен. Отвечаем в течение часа.</p>
+        </div>
+        <div class="how__arrow">→</div>
+        <div class="how__step">
+          <div class="how__num">02</div>
+          <h3>Разбираемся вместе</h3>
+          <p>Для ремонта — диагностика по фото или при сдаче аппарата. Для покупки — подбираем модель под бюджет. Для отеля — согласуем условия.</p>
+        </div>
+        <div class="how__arrow">→</div>
+        <div class="how__step">
+          <div class="how__num">03</div>
+          <h3>Выполняем работу</h3>
+          <p>Ремонт в срок, настройка удалённо или с выездом, размещение с подключением в тот же день. Видео-отчёт по запросу.</p>
+        </div>
+        <div class="how__arrow">→</div>
+        <div class="how__step">
+          <div class="how__num">04</div>
+          <h3>Результат с гарантией</h3>
+          <p>Майнер работает и приносит доход. Выдаём гарантию на все виды работ. На связи после сдачи.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <div class="section-label">О нас</div>
+        <h2 class="section-title">СКМ — это эксперт,<br>а не просто сервис</h2>
+        <p>Мы работаем с ASIC-майнерами с 2022 года. За это время продали тысячи аппаратов, прошли через сотни сложных поломок и знаем каждую модель изнутри.</p>
+        <p>Принимаем аппараты из других городов — самовывоз или СДЭК. Работаем удалённо и с выездом.</p>
+        <ul class="about__list">
+          <li>Диагностика бесплатно при сдаче в ремонт</li>
+          <li>Гарантия на все виды работ</li>
+          <li>Видео-отчёт по желанию</li>
+          <li>Честная цена без скрытых доплат</li>
+        </ul>
+        <a href="https://t.me/stroev85" target="_blank" class="btn btn--primary">Написать в Telegram</a>
+      </div>
+      <div class="about__visual">
+        <div class="about__card">
+          <div class="about__qr-wrap">
+            <svg class="about__qr-icon" viewBox="0 0 80 80" fill="none">
+              <rect x="4" y="4" width="30" height="30" rx="4" stroke="#4F6EF7" stroke-width="3"/>
+              <rect x="12" y="12" width="14" height="14" rx="2" fill="#4F6EF7" opacity="0.4"/>
+              <rect x="46" y="4" width="30" height="30" rx="4" stroke="#4F6EF7" stroke-width="3"/>
+              <rect x="54" y="12" width="14" height="14" rx="2" fill="#4F6EF7" opacity="0.4"/>
+              <rect x="4" y="46" width="30" height="30" rx="4" stroke="#4F6EF7" stroke-width="3"/>
+              <rect x="12" y="54" width="14" height="14" rx="2" fill="#4F6EF7" opacity="0.4"/>
+              <rect x="46" y="46" width="8" height="8" rx="1" fill="#4F6EF7"/>
+              <rect x="58" y="46" width="8" height="8" rx="1" fill="#4F6EF7"/>
+              <rect x="46" y="58" width="8" height="8" rx="1" fill="#4F6EF7"/>
+              <rect x="58" y="58" width="8" height="8" rx="1" fill="#7B4FFF"/>
+            </svg>
+          </div>
+          <p class="about__card-label">Telegram-канал</p>
+          <p class="about__card-handle">@skm_mining</p>
+          <p class="about__card-sub">Разборы поломок, советы и актуальные цены на оборудование</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="section-label">Связь</div>
+      <h2 class="section-title">Напишите нам</h2>
+      <p class="contact__sub">Отвечаем быстро. Консультация бесплатна.</p>
+      <div class="contact__cards">
+        <a href="https://t.me/stroev85" target="_blank" class="contact__card contact__card--primary">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="contact__card-icon">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <div>
+            <span class="contact__card-title">Telegram</span>
+            <span class="contact__card-val">@stroev85</span>
+          </div>
+        </a>
+        <a href="tel:+79823430128" class="contact__card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact__card-icon">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <div>
+            <span class="contact__card-title">Телефон</span>
+            <span class="contact__card-val">+7 982 343-01-28</span>
+          </div>
+        </a>
+        <div class="contact__card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact__card-icon">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          <div>
+            <span class="contact__card-title">Адрес</span>
+            <span class="contact__card-val">Уточните в Telegram</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__logo">
+        <img src="logo.png" alt="СКМ" class="footer__logo-img" />
+        <div>
+          <div class="footer__logo-name">СКМ</div>
+          <div class="footer__logo-sub">Система Контроля Майнинга</div>
+        </div>
+      </div>
+      <div class="footer__copy">
+        © 2025 СКМ · <a href="https://t.me/skm_mining" target="_blank">@skm_mining</a>
+      </div>
+      <div class="footer__slogan">Знаем. Делаем. Отвечаем.</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
